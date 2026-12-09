@@ -63,18 +63,18 @@ h2 {
 	border-bottom: 2px solidblue;
 	padding-bottom: 0.4rem;
 	}
+
 .top-chrome {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: #ffffff; /* Prevents scrolled text from bleeding through */
+  width: 100%;
+  background-color: #228B22;
 }
-
 .site-header {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  padding: 0.75rem 1.25rem;
+  position: static;
+  text-align: center;
+  padding: 0.75rem 1rem;
 }
 .site-header h1 {
   margin: 0;
@@ -82,13 +82,11 @@ h2 {
 }
 
 .site-nav {
-  position: fixed;
+   position: static;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.5rem 1.25rem;
-  width: 100%;
-  box-sizing: border-box;
   padding: 0.6rem 1rem;
   background-color: #1b6e1b;
 }
