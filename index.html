@@ -190,6 +190,14 @@ h2 {
   padding: 0.6rem 1rem;
   background-color: #1b6e1b;
 	}
+.top-bar {
+  display: flex;
+  flex-direction: column; /* Stacks header on top, nav below */
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+}
 .timeline-item {
 	border-left: 3px solid green;
 	padding-left:1rem;
@@ -206,6 +214,7 @@ footer {
 </head>
 <body>
 
+	<div class="top-bar">
 <header class="site-header">
   <h1 style="color:yellow;">Be Healthy Now For A Healthier Tomorrow!</h1>
   <nav class="site-nav">
@@ -217,6 +226,7 @@ footer {
     <a href="#summary">Summary</a>
   </nav>
 </header>
+	</div>
 	
 		<section id="home">
 <h1 style="color:white;">You might be wondering, <br> "Why Do I Need To Be a Healthier Person?"</h1><br>
