@@ -63,21 +63,20 @@ h2 {
 	border-bottom: 2px solidblue;
 	padding-bottom: 0.4rem;
 	}
-.top-bar {
+.top-chrome {
   position: sticky;
   top: 0;
-  z-index: 100;
-  width: 100%;
-}
-.site-header {
-  position: fixed;
-  width: 100%;
-  box-sizing: border-box;
-  background-color: #228b22;
-  padding: 1rem 1rem 0.6rem;
-  text-align: center;
+  z-index: 1000;
+  background: #ffffff; /* Prevents scrolled text from bleeding through */
 }
 
+.site-header,
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+}
 .site-header h1 {
   margin: 0;
   color: #ffeb3b;
@@ -127,7 +126,7 @@ footer {
 </head>
 <body>
 
-	<div class="top-bar">
+	<div class="top-chrome">
 <header class="site-header">
   <h1 style="color:yellow;">Be Healthy Now For A Healthier Tomorrow!</h1>
   <nav class="site-nav">
