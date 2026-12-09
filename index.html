@@ -61,17 +61,31 @@ h2 {
 	border-bottom: 2px solidblue;
 	padding-bottom: 0.4rem;
 	}
-.site-top {
+.site-header {
+  display: flex;
+  flex-direction: column; /* title on top, nav underneath */
   position: sticky;
   top: 0;
-  z-index: 1000;
-  background: #228B22;
+  z-index: 100;
+  background-color: #228b22;
 }
 
-.brand {
-  padding: 12px 20px;
-  font-weight: 700;
+.site-header h1 {
+  margin: 0;
+  padding: 1rem 1rem 0.6rem;
+  text-align: center;
+  color: #ffeb3b;
 }
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.25rem;
+  width: 100%;
+  padding: 0.6rem 1rem;
+  background-color: #1b6e1b;
+	}
 .timeline-item {
 	border-left: 3px solid green;
 	padding-left:1rem;
